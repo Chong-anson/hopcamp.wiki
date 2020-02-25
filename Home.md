@@ -12,6 +12,9 @@ Welcome to the HipCamp wiki!
 | `session_token`   | string      | not null, indexed, unique |
 | `created_at`      | datetime    | not null                  |
 | `updated_at`      | datetime    | not null                  |
+index on `username, unique: true` 
+index on `email, unique: true`
+index on `session_token, unique: true`
 
 `Trips`
 | `column names` | `data type` | `details`        |
@@ -24,6 +27,10 @@ Welcome to the HipCamp wiki!
 | `group_size`   | integer     | not null         |
 | `created_at`   | datetime    | not null         |
 | `updated_at`   | datetime    | not null         |
+`user_id` references to the user who booked the trip
+index on `user_id`
+`campsite_id` references to the campsite being booked
+index on `campsite_id`
 
 `Campsites`
 | `column names` | `data type` | `details`        |
@@ -53,6 +60,10 @@ Welcome to the HipCamp wiki!
 | `review_id`    | integer     | not null  |
 | `user_id`      | integer     | not null  |
 | `campsite_id`  | integer     | not null  |
+`review_id` references to the review made on the campsite 
+`user_id` references to the author of the review
+`campsite_id` references to the campsite being reviewed 
+indexed on `[:user_id, :campsite_id], unique: true`
 
 `Campsites_taggings`
 | `column names` | `data type` | `details`             |
