@@ -12,11 +12,11 @@ Welcome to the HipCamp wiki!
 | `session_token`   | string      | not null, indexed, unique |
 | `created_at`      | datetime    | not null                  |
 | `updated_at`      | datetime    | not null                  |
+
 index on `username, unique: true` 
 index on `email, unique: true`
 index on `session_token, unique: true`
-
-
+***
 `Trips`
 | `column names` | `data type` | `details`        |
 |----------------|-------------|------------------|
@@ -32,7 +32,7 @@ index on `session_token, unique: true`
 index on `user_id`
 `campsite_id` references to the campsite being booked
 index on `campsite_id`
-
+***
 
 `Campsites`
 | `column names` | `data type` | `details`        |
@@ -44,7 +44,7 @@ index on `campsite_id`
 | `type`         | string      | not null         |
 | `created_at`   | datetime    | not null         |
 | `updated_at`   | datetime    | not null         |
-
+***
 
 `Reviews`
 | `column names` | `data type` | `details`         |
@@ -56,6 +56,7 @@ index on `campsite_id`
 | `created_at`   | datetime    | not null          |
 | `updated_at`   | datetime    | not null          |
 
+***
 
 `Campsites_reviews`
 | `column names` | `data type` | `details` |
@@ -69,6 +70,7 @@ index on `campsite_id`
 `campsite_id` references to the campsite being reviewed 
 indexed on `[:user_id, :campsite_id], unique: true`
 
+***
 
 `Campsites_taggings`
 | `column names` | `data type` | `details`             |
@@ -79,6 +81,7 @@ indexed on `[:user_id, :campsite_id], unique: true`
 | `created_at`   | datetime    | not null              |
 | `updated_at`   | datetime    | not null              |
 
+***
 
 `Tags`
 | `column names` | `data type` | `details`             |
@@ -89,4 +92,5 @@ indexed on `[:user_id, :campsite_id], unique: true`
 | `created_at`   | datetime    | not null              |
 | `updated_at`   | datetime    | not null              |
 
+***
 
