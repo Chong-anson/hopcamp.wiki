@@ -28,7 +28,7 @@ index on `session_token, unique: true`
 | `created_at`   | datetime    | not null         |
 | `updated_at`   | datetime    | not null         |
 
-***
+
 
 `user_id` references to the user who booked the trip
 index on `user_id`
