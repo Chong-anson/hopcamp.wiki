@@ -47,15 +47,15 @@ index on `campsite_id`
 ***
 
 `Reviews`
-| `column names` | `data type` | `details`         |
-|----------------|-------------|-------------------|
-| `id`           | integer     | not null          |
-| `title`        | string      | not null, indexed |
-| `body`         | text        | not null          |
-| `rating`       | integer     | not null          |
-| `created_at`   | datetime    | not null          |
-| `updated_at`   | datetime    | not null          |
-
+| `column names` | `data type` | `details`            |
+|----------------|-------------|----------------------|
+| `id`           | integer     | not null             |
+| `title`        | string      | not null, indexed    |
+| `body`         | text        | not null             |
+| `rating`       | integer     | not null, range(1-5) |
+| `created_at`   | datetime    | not null             |
+| `updated_at`   | datetime    | not null             |
+Rating, inclusion 
 ***
 
 `Campsites_reviews`
