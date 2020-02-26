@@ -87,13 +87,12 @@ indexed on `[:user_id, :campsite_id], unique: true`
 ***
 
 `Tags`
-| `column names` | `data type` | `details`             |
-|----------------|-------------|-----------------------|
-| `id`           | integer     | not null              |
-| `campsite_id`  | integer     | not null, foreign key |
-| `tag_id`       | integer     | not null, foreign key |
-| `created_at`   | datetime    | not null              |
-| `updated_at`   | datetime    | not null              |
+| `column names` | `data type` | `details` |
+|----------------|-------------|-----------|
+| `id`           | integer     | not null  |
+| `tag_name`     | string      | not null  |
+| `created_at`   | datetime    | not null  |
+| `updated_at`   | datetime    | not null  |
 
 ***
 
