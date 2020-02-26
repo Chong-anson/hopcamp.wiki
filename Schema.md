@@ -27,6 +27,9 @@ index on `session_token, unique: true`
 | `group_size`   | integer     | not null         |
 | `created_at`   | datetime    | not null         |
 | `updated_at`   | datetime    | not null         |
+
+***
+
 `user_id` references to the user who booked the trip
 index on `user_id`
 `campsite_id` references to the campsite being booked
