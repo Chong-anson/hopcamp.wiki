@@ -86,7 +86,7 @@ indexed on `[:user_id, :campsite_id], unique: true`
 
 ***
 
-`Tags`
+`Activities_tags`
 | `column names` | `data type` | `details` |
 |----------------|-------------|-----------|
 | `id`           | integer     | not null  |
