@@ -1,1 +1,95 @@
-a
+
+`Users`
+| `column name`     | `data type` | `details`                 |
+|-------------------|-------------|---------------------------|
+| `id`              | integer     | not null, primary ley     |
+| `username`        | string      | not null, indexed, unique |
+| `first_name`      | string      | not null                  |
+| `last_name`       | string      | not null                  |
+| `email`           | string      | not null, indexed,unique  |
+| `password_digest` | string      | not null                  |
+| `session_token`   | string      | not null, indexed, unique |
+| `created_at`      | datetime    | not null                  |
+| `updated_at`      | datetime    | not null                  |
+
+index on `username, unique: true` 
+index on `email, unique: true`
+index on `session_token, unique: true`
+***
+`Trips`
+| `column names` | `data type` | `details`        |
+|----------------|-------------|------------------|
+| `id`           | integer     | not null, unique |
+| `user_id`      | integer     | not null         |
+| `campsite_id`  | integer     | not null         |
+| `start_date`   | datetime    | not null         |
+| `end_date      | datetime    | not null         |
+| `group_size`   | integer     | not null         |
+| `created_at`   | datetime    | not null         |
+| `updated_at`   | datetime    | not null         |
+`user_id` references to the user who booked the trip
+index on `user_id`
+`campsite_id` references to the campsite being booked
+index on `campsite_id`
+***
+
+`Campsites`
+| `column names` | `data type` | `details`        |
+|----------------|-------------|------------------|
+| `id`           | integer     | not null         |
+| `capacity`     | integer     | not null         |
+| `price`        | integer     | not null         |
+| `venue`        | string      | not null, unique |
+| `type`         | string      | not null         |
+| `created_at`   | datetime    | not null         |
+| `updated_at`   | datetime    | not null         |
+***
+
+`Reviews`
+| `column names` | `data type` | `details`            |
+|----------------|-------------|----------------------|
+| `id`           | integer     | not null             |
+| `title`        | string      | not null, indexed    |
+| `body`         | text        | not null             |
+| `rating`       | integer     | not null, range(1-5) |
+| `created_at`   | datetime    | not null             |
+| `updated_at`   | datetime    | not null             |
+Rating, inclusion 
+***
+
+`Campsites_reviews`
+| `column names` | `data type` | `details` |
+|----------------|-------------|-----------|
+| `id`           | integer     | not null  |
+| `review_id`    | integer     | not null  |
+| `user_id`      | integer     | not null  |
+| `campsite_id`  | integer     | not null  |
+`review_id` references to the review made on the campsite 
+`user_id` references to the author of the review
+`campsite_id` references to the campsite being reviewed 
+indexed on `[:user_id, :campsite_id], unique: true`
+
+***
+
+`Campsites_taggings`
+| `column names` | `data type` | `details`             |
+|----------------|-------------|-----------------------|
+| `id`           | integer     | not null              |
+| `campsite_id`  | integer     | not null, foreign key |
+| `tag_id`       | integer     | not null, foreign key |
+| `created_at`   | datetime    | not null              |
+| `updated_at`   | datetime    | not null              |
+
+***
+
+`Tags`
+| `column names` | `data type` | `details`             |
+|----------------|-------------|-----------------------|
+| `id`           | integer     | not null              |
+| `campsite_id`  | integer     | not null, foreign key |
+| `tag_id`       | integer     | not null, foreign key |
+| `created_at`   | datetime    | not null              |
+| `updated_at`   | datetime    | not null              |
+
+***
+
