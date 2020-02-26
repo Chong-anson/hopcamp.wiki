@@ -1,5 +1,6 @@
-{
-    entities:{
+``` JavaScripts
+{  
+   entities:{
         users:{
             1:{
                 id: 1
@@ -95,7 +96,6 @@
                 id:2,
                 tagName: "paddling"
             }
-
         }
     },
     ui:{
@@ -107,5 +107,5 @@
     session:{
         currentUserId: 10
     }
-
 }
+```
