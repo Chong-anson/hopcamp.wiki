@@ -67,6 +67,7 @@ Rating, inclusion
 | `review_id`    | integer     | not null  |
 | `user_id`      | integer     | not null  |
 | `campsite_id`  | integer     | not null  |
+
 `review_id` references to the review made on the campsite 
 `user_id` references to the author of the review
 `campsite_id` references to the campsite being reviewed 
