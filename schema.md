@@ -16,7 +16,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 ***
-`Trips`
+`Bookings`
 | `column names` | `data type` | `details`        |
 |----------------|-------------|------------------|
 | `id`           | integer     | not null, unique |
@@ -86,7 +86,7 @@
 
 ***
 
-`Activities_tags`
+`Tags`
 | `column names` | `data type` | `details` |
 |----------------|-------------|-----------|
 | `id`           | integer     | not null  |
