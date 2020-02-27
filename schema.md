@@ -97,7 +97,7 @@
 
 ***
 
-`Category`
+`Categories`
 | `column names` | `data type` | `details` |
 |----------------|-------------|-----------|
 | `id`           | integer     | not null  |
