@@ -55,7 +55,6 @@
 | `title`       | string    | not null, indexed |
 | `body`        | text      | not null          |
 | `rating`      | integer   | not null          |
-| `review_id`   | integer   | not null, indexed |
 | `campsite_id` | integer   | not null, indexed |
 | `user_id`     | integer   | not null, indexed |
 | `created_at`  | datetime  | not null          |
