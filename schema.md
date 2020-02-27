@@ -23,7 +23,7 @@
 | `user_id`      | integer     | not null         |
 | `campsite_id`  | integer     | not null         |
 | `start_date`   | datetime    | not null         |
-| `end_date      | datetime    | not null         |
+| `end_date`     | datetime    | not null         |
 | `group_size`   | integer     | not null         |
 | `created_at`   | datetime    | not null         |
 | `updated_at`   | datetime    | not null         |
@@ -49,25 +49,19 @@
 ***
 
 `reviews`
-| column name    | data type   | details              |
-|----------------|-------------|----------------------|
-| `id`           | integer     | not null             |
-| `title`        | string      | not null, indexed    |
-| `body`         | text        | not null             |
-| `rating`       | integer     | not null, range(1-5) |
-| `created_at`   | datetime    | not null             |
-| `updated_at`   | datetime    | not null             |
-* Rating, inclusion:[1:5]
-***
+| column names  | data type | details           |
+|---------------|-----------|-------------------|
+| `id`          | integer   | not null          |
+| `title`       | string    | not null, indexed |
+| `body`        | text      | not null          |
+| `rating`      | integer   | not null          |
+| `review_id`   | integer   | not null, indexed |
+| `campsite_id` | integer   | not null, indexed |
+| `user_id`     | integer   | not null, indexed |
+| `created_at`  | datetime  | not null          |
+| `updated_at`  | datetime  | not null          |
 
-`campsites_reviews`
-| column name    | data type   | detail    |
-|----------------|-------------|-----------|
-| `id`           | integer     | not null  |
-| `review_id`    | integer     | not null  |
-| `user_id`      | integer     | not null  |
-| `campsite_id`  | integer     | not null  |
-
+* rating, inclusion: (1..5)
 * `review_id` references to the review made on the campsite 
 * `user_id` references to the author of the review
 * `campsite_id` references to the campsite being reviewed 
