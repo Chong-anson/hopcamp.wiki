@@ -16,7 +16,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 ***
-`bookings`
+#  `bookings`
 | column name    | data type   | details          |
 |----------------|-------------|------------------|
 | `id`           | integer     | not null, unique |
@@ -36,7 +36,7 @@
 * index on `campsite_id`
 ***
 
-`campsites`
+# `campsites`
 | column name    | data type   | details          |
 |----------------|-------------|------------------|
 | `id`           | integer     | not null         |
@@ -48,7 +48,7 @@
 | `updated_at`   | datetime    | not null         |
 ***
 
-`reviews`
+# `reviews`
 | column names  | data type | details           |
 |---------------|-----------|-------------------|
 | `id`          | integer   | not null          |
@@ -69,7 +69,7 @@
 
 ***
 
-`campsites_taggings`
+# `campsites_taggings`
 | column name    | data type   | details               |
 |----------------|-------------|-----------------------|
 | `id`           | integer     | not null              |
@@ -80,7 +80,7 @@
 
 ***
 
-`tags`
+# `tags`
 | column name    | data type   | details           |
 |----------------|-------------|-------------------|
 | `id`           | integer     | not null          |
@@ -92,7 +92,7 @@
 
 ***
 
-`categories`
+# `categories`
 | column name    | data type   | details   |
 |----------------|-------------|-----------|
 | `id`           | integer     | not null  |
