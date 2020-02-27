@@ -87,12 +87,20 @@
 ***
 
 `Tags`
-| `column names` | `data type` | `details` |
-|----------------|-------------|-----------|
-| `id`           | integer     | not null  |
-| `tag_name`     | string      | not null  |
-| `created_at`   | datetime    | not null  |
-| `updated_at`   | datetime    | not null  |
+| `column names` | `data type` | `details`         |
+|----------------|-------------|-------------------|
+| `id`           | integer     | not null          |
+| `tag_name`     | string      | not null          |
+| `category_id`  | integer     | not null, indexed |
+| `created_at`   | datetime    | not null          |
+| `updated_at`   | datetime    | not null          |
 
 ***
 
+`Category`
+| `column names` | `data type` | `details` |
+|----------------|-------------|-----------|
+| `id`           | integer     | not null  |
+| `name`         | string      | not null  |
+| `created_at`   | datetime    | not null  |
+| `updated_at`   | datetime    | not null  |
