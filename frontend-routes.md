@@ -22,9 +22,9 @@ The following routes, defined in `App`, will render component between `NavBar` a
     * SessionForm
 * `/user/:userId`
     * ProfileComponent 
-    * `/trips`
-    * `/saves`
-    * `/reviews`
+        * trips
+        * saves
+        * reviews
 * `/search`
     * SortBox
     * ResultsComponent
