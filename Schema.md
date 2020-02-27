@@ -12,9 +12,9 @@
 | `created_at`      | datetime    | not null                  |
 | `updated_at`      | datetime    | not null                  |
 
-index on `username, unique: true` 
-index on `email, unique: true`
-index on `session_token, unique: true`
+* index on `username, unique: true` 
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 ***
 `Trips`
 | `column names` | `data type` | `details`        |
@@ -30,10 +30,10 @@ index on `session_token, unique: true`
 
 
 
-`user_id` references to the user who booked the trip
-index on `user_id`
-`campsite_id` references to the campsite being booked
-index on `campsite_id`
+* `user_id` references to the user who booked the trip
+* index on `user_id`
+* `campsite_id` references to the campsite being booked
+* index on `campsite_id`
 ***
 
 `Campsites`
@@ -57,7 +57,7 @@ index on `campsite_id`
 | `rating`       | integer     | not null, range(1-5) |
 | `created_at`   | datetime    | not null             |
 | `updated_at`   | datetime    | not null             |
-Rating, inclusion 
+* Rating, inclusion:[1:5]
 ***
 
 `Campsites_reviews`
@@ -68,10 +68,10 @@ Rating, inclusion
 | `user_id`      | integer     | not null  |
 | `campsite_id`  | integer     | not null  |
 
-`review_id` references to the review made on the campsite 
-`user_id` references to the author of the review
-`campsite_id` references to the campsite being reviewed 
-indexed on `[:user_id, :campsite_id], unique: true`
+* `review_id` references to the review made on the campsite 
+* `user_id` references to the author of the review
+* `campsite_id` references to the campsite being reviewed 
+* indexed on `[:user_id, :campsite_id], unique: true`
 
 ***
 
