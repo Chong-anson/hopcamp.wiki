@@ -42,12 +42,23 @@
 | `id`           | integer     | not null         |
 | `capacity`     | integer     | not null         |
 | `price`        | integer     | not null         |
-| `venue`        | string      | not null, unique |
+| `venue_id`     | integer     | not null, unique |
 | `type`         | string      | not null         |
 | `created_at`   | datetime    | not null         |
 | `updated_at`   | datetime    | not null         |
-***
+* `venue_id` references to the the city that the campsite is in.
 
+***
+# `cities`
+| column names | data type | details           |
+|--------------|-----------|-------------------|
+| `id`         | integer   | not null          |
+| `name`       | string    | not null, indexed |
+| `created_at` | datetime  | not null          |
+| `updated_at` | datetime  | not null          |
+
+
+***
 # `reviews`
 | column names  | data type | details           |
 |---------------|-----------|-------------------|
