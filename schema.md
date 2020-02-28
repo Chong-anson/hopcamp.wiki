@@ -17,18 +17,16 @@
 * index on `session_token, unique: true`
 ***
 #  `bookings`
-| column name    | data type   | details          |
-|----------------|-------------|------------------|
-| `id`           | integer     | not null, unique |
-| `user_id`      | integer     | not null         |
-| `campsite_id`  | integer     | not null         |
-| `start_date`   | datetime    | not null         |
-| `end_date`     | datetime    | not null         |
-| `group_size`   | integer     | not null         |
-| `created_at`   | datetime    | not null         |
-| `updated_at`   | datetime    | not null         |
-
-
+| column names  | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, unique               |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `campsite_id` | integer   | not null, indexed, foreign key |
+| `start_date`  | datetime  | not null                       |
+| `end_date     | datetime  | not null                       |
+| `group_size`  | integer   | not null                       |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
 * `user_id` references to the user who booked the trip
 * index on `user_id`
@@ -42,7 +40,7 @@
 | `id`           | integer     | not null         |
 | `capacity`     | integer     | not null         |
 | `price`        | integer     | not null         |
-| `venue_id`     | integer     | not null, unique |
+| `venue_id`     | integer     | not null, indexed, foreign_key |
 | `type`         | string      | not null         |
 | `created_at`   | datetime    | not null         |
 | `updated_at`   | datetime    | not null         |
