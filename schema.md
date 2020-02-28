@@ -29,9 +29,8 @@
 | `updated_at`  | datetime  | not null                       |
 
 * `user_id` references to the user who booked the trip
-* index on `user_id`
 * `campsite_id` references to the campsite being booked
-* index on `campsite_id`
+* index on `user_id`,`campsite_id`
 ***
 
 # `campsites`
@@ -45,7 +44,7 @@
 | `created_at`   | datetime    | not null         |
 | `updated_at`   | datetime    | not null         |
 * `venue_id` references to the the city that the campsite is in.
-
+* index on `venue_id`
 ***
 # `cities`
 | column names | data type | details           |
@@ -64,8 +63,8 @@
 | `title`       | string    | not null, indexed |
 | `body`        | text      | not null          |
 | `rating`      | integer   | not null          |
-| `campsite_id` | integer   | not null, indexed |
-| `user_id`     | integer   | not null, indexed |
+| `campsite_id` | integer   | not null, indexed, foreign key |
+| `user_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null          |
 | `updated_at`  | datetime  | not null          |
 
@@ -73,6 +72,7 @@
 * `review_id` references to the review made on the campsite 
 * `user_id` references to the author of the review
 * `campsite_id` references to the campsite being reviewed 
+* indexed on `campsite_id`
 * indexed on `[:user_id, :campsite_id], unique: true`
 
 ***
@@ -81,11 +81,13 @@
 | column name    | data type   | details               |
 |----------------|-------------|-----------------------|
 | `id`           | integer     | not null              |
-| `campsite_id`  | integer     | not null, foreign key |
-| `tag_id`       | integer     | not null, foreign key |
+| `campsite_id`  | integer     | not null, indexed, foreign key |
+| `tag_id`       | integer     | not null, indexed, foreign key |
 | `created_at`   | datetime    | not null              |
 | `updated_at`   | datetime    | not null              |
-
+* `campsite_id` references to the campsite that the tag attached to 
+* `tag_id` references to the tag for that campsite
+* index on `campstie_id`, `tag_id`
 ***
 
 # `tags`
@@ -93,10 +95,11 @@
 |----------------|-------------|-------------------|
 | `id`           | integer     | not null          |
 | `tag_name`     | string      | not null          |
-| `category_id`  | integer     | not null, indexed |
+| `category_id`  | integer     | not null, indexed, foreign key |
 | `created_at`   | datetime    | not null          |
 | `updated_at`   | datetime    | not null          |
 * `category_id` references to categories that the tag belongs to
+* index on `category_id`
 
 ***
 
