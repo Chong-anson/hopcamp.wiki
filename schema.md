@@ -23,7 +23,7 @@
 | `user_id`     | integer   | not null, indexed, foreign key |
 | `campsite_id` | integer   | not null, indexed, foreign key |
 | `start_date`  | datetime  | not null                       |
-| `end_date     | datetime  | not null                       |
+| `end_date`    | datetime  | not null                       |
 | `group_size`  | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
@@ -37,6 +37,7 @@
 | column name    | data type   | details          |
 |----------------|-------------|------------------|
 | `id`           | integer     | not null         |
+| `name`         | string      | not null, unique, indexed         |
 | `capacity`     | integer     | not null         |
 | `price`        | integer     | not null         |
 | `venue_id`     | integer     | not null, indexed, foreign_key |
@@ -45,6 +46,7 @@
 | `updated_at`   | datetime    | not null         |
 * `venue_id` references to the the city that the campsite is in.
 * index on `venue_id`
+* index on `name`, uniqueness: true
 ***
 # `cities`
 | column names | data type | details           |
@@ -53,7 +55,7 @@
 | `name`       | string    | not null, indexed |
 | `created_at` | datetime  | not null          |
 | `updated_at` | datetime  | not null          |
-
+* index on `name`
 
 ***
 # `reviews`
@@ -72,7 +74,7 @@
 * `review_id` references to the review made on the campsite 
 * `user_id` references to the author of the review
 * `campsite_id` references to the campsite being reviewed 
-* indexed on `campsite_id`
+* indexed on `title`, `campsite_id`
 * indexed on `[:user_id, :campsite_id], unique: true`
 
 ***
