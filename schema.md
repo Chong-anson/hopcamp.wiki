@@ -19,7 +19,7 @@
 #  `bookings`
 | column names  | data type | details                        |
 |---------------|-----------|--------------------------------|
-| `id`          | integer   | not null                       |
+| `id`          | integer   | not null, primary key                    |
 | `user_id`     | integer   | not null, indexed, foreign key |
 | `campsite_id` | integer   | not null, indexed, foreign key |
 | `start_date`  | datetime  | not null                       |
@@ -32,6 +32,17 @@
 * `campsite_id` references to the campsite being booked
 * index on `user_id`,`campsite_id`
 ***
+# `owners`
+| column names  | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, unique               |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `campsite_id` | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+* `user_id` references to the user who booked the trip
+* `campsite_id` references to the campsite being booked
+* index on `user_id`,`campsite_id`
 
 # `campsites`
 | column name    | data type   | details          |
@@ -41,12 +52,14 @@
 | `capacity`     | integer     | not null         |
 | `price`        | integer     | not null         |
 | `venue_id`     | integer     | not null, indexed, foreign_key |
+| `user_id`      | integer     | not null, indexed, foreign_key |
 | `type`         | string      | not null         |
 | `created_at`   | datetime    | not null         |
 | `updated_at`   | datetime    | not null         |
 * `venue_id` references to the the city that the campsite is in.
 * index on `venue_id`
 * index on `name`, uniqueness: true
+* 
 ***
 # `cities`
 | column names | data type | details           |
