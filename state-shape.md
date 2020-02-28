@@ -13,7 +13,7 @@
                 email: "lemontree@gmail.com"
             }
         },
-        trips:{
+        bookings:{
             1:{
                 id: 1,
                 userId: 1,
