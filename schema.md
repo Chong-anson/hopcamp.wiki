@@ -2,7 +2,7 @@
 # `users`
 | column name       | data type   | details                   |
 |-------------------|-------------|---------------------------|
-| `id`              | integer     | not null, primary ley     |
+| `id`              | integer     | not null, primary key     |
 | `username`        | string      | not null, indexed, unique |
 | `first_name`      | string      | not null                  |
 | `last_name`       | string      | not null                  |
@@ -19,7 +19,7 @@
 #  `bookings`
 | column names  | data type | details                        |
 |---------------|-----------|--------------------------------|
-| `id`          | integer   | not null, unique               |
+| `id`          | integer   | not null                       |
 | `user_id`     | integer   | not null, indexed, foreign key |
 | `campsite_id` | integer   | not null, indexed, foreign key |
 | `start_date`  | datetime  | not null                       |
@@ -36,7 +36,7 @@
 # `campsites`
 | column name    | data type   | details          |
 |----------------|-------------|------------------|
-| `id`           | integer     | not null         |
+| `id`           | integer     | not null, primary key        |
 | `name`         | string      | not null, unique, indexed         |
 | `capacity`     | integer     | not null         |
 | `price`        | integer     | not null         |
@@ -51,7 +51,7 @@
 # `cities`
 | column names | data type | details           |
 |--------------|-----------|-------------------|
-| `id`         | integer   | not null          |
+| `id`         | integer   | not null, primary key          |
 | `name`       | string    | not null, indexed |
 | `created_at` | datetime  | not null          |
 | `updated_at` | datetime  | not null          |
@@ -61,7 +61,7 @@
 # `reviews`
 | column names  | data type | details           |
 |---------------|-----------|-------------------|
-| `id`          | integer   | not null          |
+| `id`          | integer   | not null, primary key          |
 | `title`       | string    | not null, indexed |
 | `body`        | text      | not null          |
 | `rating`      | integer   | not null          |
@@ -82,7 +82,7 @@
 # `campsites_taggings`
 | column name    | data type   | details               |
 |----------------|-------------|-----------------------|
-| `id`           | integer     | not null              |
+| `id`           | integer     | not null, primary key              |
 | `campsite_id`  | integer     | not null, indexed, foreign key |
 | `tag_id`       | integer     | not null, indexed, foreign key |
 | `created_at`   | datetime    | not null              |
@@ -95,7 +95,7 @@
 # `tags`
 | column name    | data type   | details           |
 |----------------|-------------|-------------------|
-| `id`           | integer     | not null          |
+| `id`           | integer     | not null, primary key          |
 | `tag_name`     | string      | not null          |
 | `category_id`  | integer     | not null, indexed, foreign key |
 | `created_at`   | datetime    | not null          |
@@ -108,7 +108,7 @@
 # `categories`
 | column name    | data type   | details   |
 |----------------|-------------|-----------|
-| `id`           | integer     | not null  |
+| `id`           | integer     | not null, primary key  |
 | `name`         | string      | not null  |
 | `created_at`   | datetime    | not null  |
 | `updated_at`   | datetime    | not null  |
