@@ -63,7 +63,7 @@
 * index on `venue_id`
 * index on `name`, uniqueness: true'
 * index on `[:lat, :lng], uniqueness: true`
-* `type`: inclusion: {in: ["CAMPSITE", "RV_PARK", "GLAMPING"] }
+* `type`: inclusion: {in: ["CAMPING", "RV", "GLAMPING"] }
 ***
 # `cities`
 | column names | data type | details           |
