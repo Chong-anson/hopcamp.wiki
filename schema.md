@@ -19,15 +19,16 @@
 #  `bookings`
 | column names  | data type | details                        |
 |---------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key                    |
+| `id`          | integer   | not null, primary key          |
 | `user_id`     | integer   | not null, indexed, foreign key |
 | `campsite_id` | integer   | not null, indexed, foreign key |
+| `status`      | string    | not null                       |
 | `start_date`  | datetime  | not null                       |
 | `end_date`    | datetime  | not null                       |
 | `group_size`  | integer   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
-
+* `status`: inclusion: {in: ["PENDING", "APPROVED", "DENIED"]}
 * `user_id` references to the user who booked the trip
 * `campsite_id` references to the campsite being booked
 * index on `user_id`,`campsite_id`
