@@ -1,4 +1,4 @@
-Welcome to the HipCamp wiki!
+Welcome to the HopCamp (Hipcamp clone) wiki!
 
 
 # HipCamp-Clone Design Document
