@@ -106,7 +106,7 @@
 | `updated_at`   | datetime    | not null              |
 * `campsite_id` references to the campsite that the tag attached to 
 * `tag_id` references to the tag for that campsite
-* index on `campstie_id`, `tag_id`
+* indexed on `[:campsite_id, :tag_id], unique: true`
 ***
 
 # `tags`
