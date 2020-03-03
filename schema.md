@@ -65,7 +65,7 @@
 * index on `[:lat, :lng], uniqueness: true`
 * `type`: inclusion: {in: ["CAMPING", "RV", "GLAMPING"] }
 ***
-# `cities`
+# `venues`
 | column names | data type | details           |
 |--------------|-----------|-------------------|
 | `id`         | integer   | not null, primary key          |
