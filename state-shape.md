@@ -1,6 +1,6 @@
 ``` js
-{  
-   entities:{
+{
+    entities:{
         users:{
             1:{
                 id: 1
@@ -36,16 +36,27 @@
                 id: 1,
                 capacity: 20,
                 price: 300,
-                venue: Yosemite,
-                type: Glamp
+                venue: "Yosemite",
+                type: "GLAMPING,
+                lat: -35.1233242,
+                lng: 122.1546332
             },
             2:{
                 id: 2,
                 capacity: 10,
                 price:  150,
-                venue: Texas,	
-                type: RV
+                venue: "Houston",	
+                type: "RV",
+                lat: -35.1233242,
+                lng: 122.1546332
             },
+        },
+        venues:{
+            1:{
+                id: 1,
+                name: "San Francisco",
+                campsites: [1, 5, 7, 10]
+            }
         },
         reviews:{
             1:{
@@ -96,6 +107,7 @@
                 id:2,
                 tagName: "paddling"
             }
+
         }
     },
     ui:{
@@ -107,5 +119,6 @@
     session:{
         currentUserId: 10
     }
+
 }
 ```
