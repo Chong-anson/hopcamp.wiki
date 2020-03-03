@@ -17,9 +17,9 @@ The following routes, defined in `App`, will render component between `NavBar` a
         * Date 
         * Camping type
 * `/login`
-    * SessionForm
+    * LoginForm
 * `/signup`
-    * SessionForm
+    * SignupForm
 * `/user/:userId`
     * ProfileComponent 
         * trips
