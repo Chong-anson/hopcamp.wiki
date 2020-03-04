@@ -10,12 +10,12 @@ Hopcamp, a HipCamp clone, is a campsite booking website. The users can look up c
 ## 3. Spots (03/03/2020)
 * Show all spots
 * Show specific spot's information
-## 4. Bookings (03/03/2020)
+## 4. Bookings (03/06/2020)
 * User can book a spot based on availability, size
-## 5. Spots search (by location & availability) & Google Maps on search (03/04/2020)
+## 5. Spots search (by location & availability) & Google Maps on search (03/08/2020)
 * Show spot search results based on filter and tags
 * Implement Google Map API
 * Search spots based on location & location
-## 6. Reviews (03/05/2020)
+## 6. Reviews (03/010/2020)
 ## 7. Production README (03/12/2020)
 
