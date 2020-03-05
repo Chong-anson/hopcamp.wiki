@@ -101,13 +101,13 @@
             1: {
                 id: 1,
                 name: "Hiking",
-                categoryId: 3,
+                category: "Activities",
                 campsites: [4, 10, 11]
             },
             2: {
                 id: 2,
-                name: "Hiking",
-                categoryId: 3,
+                name: "Boating",
+                category: "Activities",
                 campsites: [5, 15, 17]
             }
         },
@@ -138,16 +138,6 @@
                 tagId: 1
             }
         },
-        activitiesTag:{
-            1:{
-                id: 1,
-                tagName: "stargazing" 
-            },
-            2:{
-                id:2,
-                tagName: "paddling"
-            }
-
         }
     },
     ui:{
