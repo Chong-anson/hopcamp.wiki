@@ -7,7 +7,8 @@
                 firstName: "anthony",
                 lastName: "davis",
                 email: "amazing101@gmail.com",
-                bookings: [2, 5, 6]
+                bookings: [2, 5, 6],
+                campsites: [14, 20]
             },
             2:{
                 id: 2,
@@ -15,6 +16,7 @@
                 lastName: "ronald",
                 email: "lemontree@gmail.com",
                 bookings: [1, 3, 4]
+                campsites: [] 
             }
         },
         owners:{
