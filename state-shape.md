@@ -17,6 +17,13 @@
                 bookings: [1, 3, 4]
             }
         },
+        owners:{
+            1: {
+                id: 1,
+                userId: 3,
+                campsites: [5, 6, 7]
+            }
+        },
         bookings:{
             1:{
                 id: 1,
