@@ -1,4 +1,4 @@
-``` js
+```js
 {
     entities:{
         users:{
@@ -109,18 +109,6 @@
                 name: "Hiking",
                 categoryId: 3,
                 campsites: [5, 15, 17]
-            }
-        },
-        categories:{
-            1: {
-                id: 1,
-                name: "terrain",
-                tags: [1, 5, 10]
-            }
-            2: {
-                id: 2,
-                name: "activities",
-                tags: [2, 7, 9]
             }
         },
         filter:{
