@@ -3,14 +3,18 @@
     entities:{
         users:{
             1:{
-                id: 1
-                username: "amazing 101",
-                email: "amazing101@gmail.com"
+                id: 1,
+                firstName: "anthony",
+                lastName: "davis",
+                email: "amazing101@gmail.com",
+                bookings: [2, 5, 6]
             },
             2:{
-                id: 2
-                username: "blueMelon399",
-                email: "lemontree@gmail.com"
+                id: 2,
+                firstName: "david",
+                lastName: "ronald",
+                email: "lemontree@gmail.com",
+                bookings: [1, 3, 4]
             }
         },
         bookings:{
@@ -20,7 +24,7 @@
                 campsiteId: 3,
                 startDate: "05-20-2020",
                 endDate: "05-30-2020",
-                groupSize: 4
+                groupSize: 4,
             },
             2:{
                 id: 1
@@ -28,7 +32,7 @@
                 campsiteId: 3
                 startDate: "01-17-2020",
                 endDate: "01-20-2020",
-                groupSize: 5
+                groupSize: 5,
             }
         },
         campsites:{
@@ -39,7 +43,12 @@
                 venue: "Yosemite",
                 type: "GLAMPING,
                 lat: -35.1233242,
-                lng: 122.1546332
+                lng: 122.1546332,
+                description: "a good camping site in sf",
+                tags: [10, 15, 17],
+                photos: [14, 38],
+                reviews: [3, 6],
+                bookings: [10, 20]
             },
             2:{
                 id: 2,
@@ -48,7 +57,12 @@
                 venue: "Houston",	
                 type: "RV",
                 lat: -35.1233242,
-                lng: 122.1546332
+                lng: 122.1546332,
+                description: "a good camping site in yosemite",
+                tags: [3, 5, 9],
+                photos: [14, 38],
+                reviews: [3, 6],
+                bookings: [10, 20]
             },
         },
         venues:{
@@ -63,29 +77,60 @@
                 id: 1,
                 title: "best campsite","
                 body: "the best experience I have ever had!",
-                rating: 5
+                rating: 5,
+                userId: 2,
+                campsiteId: 1
             },
             2:{
                 id: 2,
                 title: "poor experience",
                 body: "no amentities at all!",
-                rating: 2
-            }
-        },
-        campsiteReviews:{
-            1:{
-                id: 1,
-                reviewId: 1,
-                userId: 2,
-                campsiteId: 1
-            }
-            2:{
-                id: 2,
-                reviewId: 2,
+                rating: 2,
                 userId: 2,
                 campsiteId: 2
             }
         },
+        tags:{
+            1: {
+                id: 1,
+                name: "Hiking",
+                categoryId: 3,
+                campsites: [4, 10, 11]
+            },
+            2: {
+                id: 2,
+                name: "Hiking",
+                categoryId: 3,
+                campsites: [5, 15, 17]
+            }
+        },
+        categories:{
+            1: {
+                id: 1,
+                name: "terrain",
+                tags: [1, 5, 10]
+            }
+            2: {
+                id: 2,
+                name: "activities",
+                tags: [2, 7, 9]
+            }
+        },
+        filter:{
+            bounds: {
+                northEast: {lat: ,lng: },
+                southWest: {lat: ,lng: }
+                },
+            capacity: 
+        }
+        photos:{
+            1: {
+                id: 1,
+                campsiteId: 3,
+                url: "./images/sample.svg",
+                order: 1
+            }
+        }
         campsiteTaggings:{
             1:{
                 id: 1,
