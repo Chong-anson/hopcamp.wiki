@@ -1,5 +1,5 @@
 Welcome to the HopCamp (Hipcamp clone) wiki!
-Live site:https://hopcamp.herokuapp.com/
+Live site: https://hopcamp.herokuapp.com/
 
 
 # HipCamp-Clone Design Document
